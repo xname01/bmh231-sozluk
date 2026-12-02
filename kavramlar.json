@@ -1,0 +1,60 @@
+[
+  {
+    "id": 1,
+    "terim": "DNS",
+    "ingilizce": "Domain Name System",
+    "hafta": 3,
+    "tanim": "İnsanların kolayca hatırladığı alan adlarını bilgisayarların ağda haberleşmek için kullandığı IP adreslerine çeviren sistemdir.",
+    "ornek": "Tarayıcıya bozok.edu.tr yazdığımızda sitenin hangi sunucuda olduğunu bulmak için önce DNS sorgusu yapılır."
+  },
+  {
+    "id": 2,
+    "terim": "HTTP Durum Kodu",
+    "ingilizce": "HTTP Status Code",
+    "hafta": 3,
+    "tanim": "Sunucunun istemciden gelen isteğe verdiği yanıtın sonucunu gösteren üç basamaklı sayıdır. 2xx başarılı, 4xx istemci hatası, 5xx ise sunucu hatası anlamına gelir.",
+    "ornek": "Bir sayfa sorunsuz açıldığında 200 OK, adresi yanlış yazdığımızda ise 404 Not Found kodu döner."
+  },
+  {
+    "id": 3,
+    "terim": "HTTPS",
+    "ingilizce": "HyperText Transfer Protocol Secure",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucu arasındaki veri alışverişini TLS ile şifreleyerek üçüncü kişilerin veriyi okumasını ve değiştirmesini engelleyen güvenli iletişim protokolüdür.",
+    "ornek": "Bankacılık sitelerine giriş yaparken şifremizin ağda açık metin olarak gitmemesi için adresin https ile başlaması gerekir."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Distributed Version Control System",
+    "hafta": 4,
+    "tanim": "Kod dosyalarında yapılan değişiklikleri zaman içinde kaydeden ve gerektiğinde eski bir sürüme dönmeyi sağlayan dağıtık versiyon kontrol programıdır.",
+    "ornek": "Projedeki çalışan kodu bozduğumuzda odev_son_final2 diye klasör kopyalamak yerine Git üzerinden önceki çalışan kayda geri döneriz."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projenin belirli bir andaki durumunun açıklayıcı bir mesajla birlikte Git deposuna kalıcı olarak kaydedilmesidir.",
+    "ornek": "İletişim formunu bitirdikten sonra yaptığımız değişikliği 'İletişim formu eklendi' mesajıyla kaydetmek bir commit işlemidir."
+  },
+  {
+    "id": 6,
+    "terim": "Paket Yöneticisi",
+    "ingilizce": "Package Manager",
+    "hafta": 4,
+    "tanim": "Projede kullanacağımız hazır kütüphaneleri ve onların ihtiyaç duyduğu diğer paketleri bulup indiren, sürümlerini yöneten araçtır.",
+    "ornek": "Tarih hesaplaması için sıfırdan kod yazmak yerine npm install dayjs komutuyla hazır paketi projeye ekleriz."
+  },
+  {
+    "id": 7,
+    "terim": "Semantik HTML",
+    "ingilizce": "Semantic HTML",
+    "hafta": 5,
+    "tanim": "Sayfadaki bölümleri sadece div kutularıyla değil, içeriğin görevini anlatan header, nav, main ve footer gibi anlamlı etiketlerle kurmaktır.",
+    "ornek": "Menüyü div yerine nav etiketiyle yazmak ekran okuyucuların ve arama motorlarının menüyü tanımasını kolaylaştırır."
+  },
+  {
+    "id": 8,
+    "terim": "Kutu Modeli",
